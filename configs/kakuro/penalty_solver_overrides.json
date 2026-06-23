@@ -1,0 +1,20 @@
+{
+  "dwave": {
+    "default": {},
+    "overrides": [
+      {
+        "config": {
+          "ALGO_LIST": ["tabu"],
+          "VERIFY_STEPS": 10000
+        },
+        "_indices": [4, 7]
+      }
+    ]
+  },
+  "qubo": {
+    "default": {
+      "ALGO_LIST": ["local_descent_2"]
+    },
+    "overrides": []
+  }
+}

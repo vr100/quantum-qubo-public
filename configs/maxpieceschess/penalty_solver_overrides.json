@@ -1,0 +1,12 @@
+{
+  "dwave": {
+    "default": {},
+    "overrides": []
+  },
+  "qubo": {
+    "default": {
+      "ALGO_LIST": ["local_descent_2"]
+    },
+    "overrides": []
+  }
+}

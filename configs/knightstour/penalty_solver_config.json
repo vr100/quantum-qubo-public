@@ -1,0 +1,17 @@
+{
+  "penalty_solver": {
+    "SEL_INDICES" : [],
+    "DEVICE" : "dwave",
+    "PS_STEPS" : 10,
+    "USE_RUN_ATTEMPTS" : false,
+    "EAGER_STOP" : false,
+    "DISPLAY" : "never",
+    "CHECK_FEASIBILITY" : true
+  },
+  "solver": {
+    "_parent": ["penalty_solver"],
+    "SOLVER_STEPS" : 1000,
+    "EAGER_STOP" : true,
+    "DISPLAY" : "success"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "USE_RUN_ATTEMPTS" : false,
+  "DEVICE" : "dwave",
+  "EAGER_STOP": false,
+  "DISPLAY": "never",
+  "CHECK_FEASIBILITY": true
+}

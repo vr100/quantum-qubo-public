@@ -1,0 +1,11 @@
+{
+  "problem_factory": {
+    "SOLVER_TYPE" : "edges"
+  },
+  "problem_edges": {
+    "BYPASS_QUICK_VERIFY": false
+  },
+  "problem_vertices": {
+    "BYPASS_QUICK_VERIFY": false
+  }
+}

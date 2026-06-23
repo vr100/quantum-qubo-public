@@ -1,0 +1,19 @@
+{
+  "dwave": {
+    "default": {},
+    "overrides": [
+      {
+        "config": {
+          "ALGO_LIST": ["tabu"]
+        },
+        "_indices": [11]
+      }
+    ]
+  },
+  "qubo": {
+    "default": {
+      "ALGO_LIST": ["local_descent_2"]
+    },
+    "overrides": []
+  }
+}

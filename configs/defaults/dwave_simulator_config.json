@@ -1,0 +1,13 @@
+{
+  "SIM_TABU_RESTARTS" : 100,
+  "SIM_TABU_TIMEOUT" : 100,
+  "SIM_TABU_COEF_Z_RESTART" : 50000,
+  "SIM_TABU_ENERGY_THRESHOLD" : null,
+  "SIM_ANNEAL_N_SWEEPS" : 1000,
+  "SIM_ANNEAL_BETA_SCHEDULE" : "geometric",
+  "SIM_ANNEAL_BETA_RANGE" : null,
+  "SIM_ANNEAL_ACCEPTANCE_CRITERIA" : "Gibbs",
+  "SIM_ANNEAL_N_SWEEPS_PER_BETA" : 1,
+  "SIM_ANNEAL_RANDOMIZE_ORDER" : true,
+  "ALGO_LIST" : ["steep_descent_composite", "simulated_anneal", "tabu"]
+}

@@ -1,0 +1,10 @@
+{
+  "SIM_ANNEAL_TEMP" : 1000,
+  "SIM_ANNEAL_SCHEDULE" : "2+",
+  "SIM_STEPS" : 10000,
+  "SIM_HALF_TIME" : 0.25,
+  "ANNEAL_SAMPLES" : 1,
+  "ANNEAL_ITERS" : 1000,
+  "DESCENT_SEARCH_2_STEPS" : 100,
+  "ALGO_LIST" : ["simulated_anneal"]
+}

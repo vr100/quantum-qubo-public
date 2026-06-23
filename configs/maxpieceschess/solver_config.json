@@ -1,0 +1,8 @@
+{
+  "SEL_INDICES" : [],
+  "DEVICE" : "dwave",
+  "USE_RUN_ATTEMPTS" : false,
+  "SOLVER_STEPS" : 10000,
+  "EAGER_STOP" : true,
+  "DISPLAY" : "success"
+}

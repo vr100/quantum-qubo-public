@@ -1,0 +1,7 @@
+{
+  "USE_RUN_ATTEMPTS" : true,
+  "DEVICE" : "dwave",
+  "DISPLAY_STATUS_CODE_MAP": true,
+  "EAGER_STOP": true,
+  "DISPLAY": "success"
+}

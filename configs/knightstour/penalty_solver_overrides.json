@@ -1,0 +1,30 @@
+{
+  "dwave": {
+    "default": {
+      "BYPASS_QUICK_VERIFY": false,
+      "VERIFY_STEPS": 1000,
+      "SEARCH_ITERS": 500,
+      "RANGE_SEARCH_ITERS": 300
+    },
+    "overrides": [
+      {
+        "config": {
+          "SEARCH_ITERS": 1000,
+          "RANGE_SEARCH_ITERS": 500,
+          "VERIFY_STEPS": 10000
+        },
+        "_indices": [9, 10, 11]
+      }
+    ]
+  },
+  "qubo": {
+    "default": {
+      "ALGO_LIST" : ["local_descent_2"],
+      "PENALTY_STEPS": 10,
+      "VERIFY_STEPS": 1000,
+      "SEARCH_ITERS": 100,
+      "RANGE_SEARCH_ITERS": 100
+    },
+    "overrides": []
+  }
+}
