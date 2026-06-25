@@ -32,7 +32,7 @@ The number of variables in this approach is smaller than the vertices approach. 
 
 ## Note:
 
-Solutions for all the puzzles were found using Edges approach on dwave. Solution could be found for only some puzzles in other configurations.
+Solutions for all the [samples](https://github.com/vr100/qubo-problems/blob/main/knightstour/samples.py) were found using Edges approach on dwave. Solution could be found for only some samples in other configurations.
 
 * Refer [penalty_values.py](https://github.com/vr100/qubo-problems/blob/main/knightstour/penalty_values.py)
 

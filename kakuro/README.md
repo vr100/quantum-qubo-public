@@ -1,5 +1,3 @@
-# Trying out algorithms for quantum computing
-
 ## Solve Kakuro using Qubolite or DWave Simulator
 
 Solving Kakuro formulated as a Quadratic Unconstrained Binary Optimization (QUBO) problem using qubolite library or dwave simulator
